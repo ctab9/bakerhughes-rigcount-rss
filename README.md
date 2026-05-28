@@ -1,5 +1,7 @@
 # Baker Hughes Rig Count — Hybrid RSS
 
+[![Build Baker Hughes RSS](https://github.com/ctab9/bakerhughes-rigcount-rss/actions/workflows/build.yml/badge.svg)](https://github.com/ctab9/bakerhughes-rigcount-rss/actions/workflows/build.yml)
+
 A generated RSS feed for the [Baker Hughes Rig Count](https://rigcount.bakerhughes.com/). Each item is a release: the **title carries the topline numbers** (from the official feed) and the **latest North America and International items link directly to the downloadable data files** (`.xlsx`/`.xlsb`) as both `<link>` and `<enclosure>`.
 
 ## Feed URL
