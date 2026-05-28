@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Baker Hughes Rig Count — Hybrid RSS</title>
+<link rel="alternate" type="application/rss+xml" title="Baker Hughes Rig Count — Data Files" href="bakerhughes-rigcount.rss.xml">
+<style>
+  body{margin:0;font-family:'Segoe UI',system-ui,sans-serif;background:#0d1117;color:#e6edf3;line-height:1.5;padding:40px 22px;max-width:760px;margin:0 auto}
+  h1{font-size:22px}h1 span{color:#f0883e}
+  a{color:#58a6ff}
+  code{background:#161b22;border:1px solid #2a3140;padding:2px 7px;border-radius:6px;font-size:13px;word-break:break-all}
+  .box{background:#161b22;border:1px solid #2a3140;border-radius:12px;padding:18px 20px;margin:18px 0}
+  .btn{display:inline-block;background:#f0883e;color:#1a0e03;font-weight:700;text-decoration:none;padding:9px 16px;border-radius:9px;margin-top:6px}
+  .muted{color:#8b949e;font-size:13px}
+  ul{padding-left:20px}li{margin:4px 0}
+</style>
+</head>
+<body>
+  <h1>Baker Hughes Rig Count <span>•</span> Hybrid RSS</h1>
+  <p class="muted">Auto-built every 6 hours by GitHub Actions. Item titles carry the topline numbers; the latest North America and International items link directly to the downloadable <code>.xlsx</code>/<code>.xlsb</code> data files (as both <code>&lt;link&gt;</code> and <code>&lt;enclosure&gt;</code>).</p>
+  <div class="box">
+    <strong>Subscribe in any RSS reader:</strong><br>
+    <code id="u">bakerhughes-rigcount.rss.xml</code><br>
+    <a class="btn" href="bakerhughes-rigcount.rss.xml">Open the feed</a>
+  </div>
+  <div class="box">
+    <strong>What's in it</strong>
+    <ul>
+      <li>Weekly North America (U.S. + Canada) releases — topline numbers in the title</li>
+      <li>Monthly International / Worldwide releases</li>
+      <li>Direct data-file download on the two current releases</li>
+    </ul>
+    <p class="muted">Source: the official feed at <a href="https://rigcount.bakerhughes.com/rss.xml">rigcount.bakerhughes.com/rss.xml</a> plus the data pages. Not affiliated with Baker Hughes.</p>
+  </div>
+  <script>
+    // show the absolute feed URL for easy copy
+    document.getElementById('u').textContent = new URL('bakerhughes-rigcount.rss.xml', location.href).href;
+  </script>
+</body>
+</html>
